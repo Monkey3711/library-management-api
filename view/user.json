@@ -1,0 +1,12 @@
+[
+  { "_id": { "$oid": "65f300000000000000000001" }, "name": "Admin User", "email": "admin@library.com", "password": "$2b$10$hashedpassword", "role": "Admin" },
+  { "_id": { "$oid": "65f300000000000000000002" }, "name": "Librarian One", "email": "librarian1@library.com", "password": "$2b$10$hashedpassword", "role": "Librarian" },
+  { "_id": { "$oid": "65f300000000000000000003" }, "name": "John Doe", "email": "john@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000004" }, "name": "Alice Smith", "email": "alice@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000005" }, "name": "Bob Johnson", "email": "bob@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000006" }, "name": "Charlie Brown", "email": "charlie@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000007" }, "name": "David Wilson", "email": "david@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000008" }, "name": "Emma Davis", "email": "emma@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000009" }, "name": "Frank Miller", "email": "frank@example.com", "password": "$2b$10$hashedpassword", "role": "Member" },
+  { "_id": { "$oid": "65f300000000000000000010" }, "name": "Grace Lee", "email": "grace@example.com", "password": "$2b$10$hashedpassword", "role": "Member" }
+]

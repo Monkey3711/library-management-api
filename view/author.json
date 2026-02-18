@@ -1,0 +1,12 @@
+[
+  { "_id": { "$oid": "65f100000000000000000001" }, "name": "J.K. Rowling", "bio": "Author of the Harry Potter series.", "birthdate": { "$date": "1965-07-31T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000002" }, "name": "George Orwell", "bio": "Author of 1984 and Animal Farm.", "birthdate": { "$date": "1903-06-25T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000003" }, "name": "Harper Lee", "bio": "Author of To Kill a Mockingbird.", "birthdate": { "$date": "1926-04-28T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000004" }, "name": "F. Scott Fitzgerald", "bio": "Author of The Great Gatsby.", "birthdate": { "$date": "1896-09-24T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000005" }, "name": "Jane Austen", "bio": "English novelist known for Pride and Prejudice.", "birthdate": { "$date": "1775-12-16T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000006" }, "name": "Mark Twain", "bio": "American writer and humorist.", "birthdate": { "$date": "1835-11-30T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000007" }, "name": "Dan Brown", "bio": "Author of The Da Vinci Code.", "birthdate": { "$date": "1964-06-22T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000008" }, "name": "Paulo Coelho", "bio": "Author of The Alchemist.", "birthdate": { "$date": "1947-08-24T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000009" }, "name": "J.R.R. Tolkien", "bio": "Author of The Lord of the Rings.", "birthdate": { "$date": "1892-01-03T00:00:00Z" } },
+  { "_id": { "$oid": "65f100000000000000000010" }, "name": "Agatha Christie", "bio": "Queen of mystery novels.", "birthdate": { "$date": "1890-09-15T00:00:00Z" } }
+]

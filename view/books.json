@@ -1,0 +1,12 @@
+[
+  { "_id": { "$oid": "65f200000000000000000001" }, "isbn": "9780747532743", "title": "Harry Potter and the Philosopher's Stone", "published_date": { "$date": "1997-06-26T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000001" }, "status": "Available" },
+  { "_id": { "$oid": "65f200000000000000000002" }, "isbn": "9780451524935", "title": "1984", "published_date": { "$date": "1949-06-08T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000002" }, "status": "Borrowed" },
+  { "_id": { "$oid": "65f200000000000000000003" }, "isbn": "9780061120084", "title": "To Kill a Mockingbird", "published_date": { "$date": "1960-07-11T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000003" }, "status": "Available" },
+  { "_id": { "$oid": "65f200000000000000000004" }, "isbn": "9780743273565", "title": "The Great Gatsby", "published_date": { "$date": "1925-04-10T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000004" }, "status": "Available" },
+  { "_id": { "$oid": "65f200000000000000000005" }, "isbn": "9781503290563", "title": "Pride and Prejudice", "published_date": { "$date": "1813-01-28T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000005" }, "status": "Borrowed" },
+  { "_id": { "$oid": "65f200000000000000000006" }, "isbn": "9780486280615", "title": "Adventures of Huckleberry Finn", "published_date": { "$date": "1884-12-10T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000006" }, "status": "Available" },
+  { "_id": { "$oid": "65f200000000000000000007" }, "isbn": "9780307474278", "title": "The Da Vinci Code", "published_date": { "$date": "2003-03-18T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000007" }, "status": "Available" },
+  { "_id": { "$oid": "65f200000000000000000008" }, "isbn": "9780062315007", "title": "The Alchemist", "published_date": { "$date": "1988-01-01T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000008" }, "status": "Borrowed" },
+  { "_id": { "$oid": "65f200000000000000000009" }, "isbn": "9780618640157", "title": "The Lord of the Rings", "published_date": { "$date": "1954-07-29T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000009" }, "status": "Available" },
+  { "_id": { "$oid": "65f200000000000000000010" }, "isbn": "9780062073488", "title": "Murder on the Orient Express", "published_date": { "$date": "1934-01-01T00:00:00Z" }, "author_id": { "$oid": "65f100000000000000000010" }, "status": "Available" }
+]
